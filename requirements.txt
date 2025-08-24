@@ -1,0 +1,26 @@
+# Core Flask dependencies
+Flask==2.3.3
+Werkzeug==2.3.7
+
+# Environment and configuration
+python-dotenv==1.0.0
+
+# Audio processing
+ffmpeg-python==0.2.0
+
+# ASR Dependencies
+# OpenAI for API-based transcription
+openai==0.28.1
+
+# Local ASR with faster-whisper (CPU-friendly)
+faster-whisper==0.10.0
+torch==2.0.1+cpu --find-links https://download.pytorch.org/whl/torch_stable.html
+
+# Development and testing
+pytest==7.4.2
+pytest-flask==1.2.0
+requests==2.31.0
+
+# Utilities
+uuid==1.30
+dataclasses-json==0.6.1
